@@ -13,3 +13,5 @@ credentials.h
 sketch.yaml
 .DS_Store
 Thumbs.db
+node_modules/
+preview.html

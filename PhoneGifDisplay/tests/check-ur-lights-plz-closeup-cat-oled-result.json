@@ -1,0 +1,19 @@
+{
+  "file": "check-ur-lights-plz-closeup-cat-oled",
+  "frames": 34,
+  "gifBytes": 27767,
+  "matchingFrame": 0,
+  "pixelMismatches": 0,
+  "pauseAndResume": "passed",
+  "status": {
+    "mode": "gif",
+    "paused": false,
+    "hasGif": true,
+    "storageReady": true,
+    "oledReady": true,
+    "gifBytes": 27767,
+    "framesShown": 375,
+    "loops": 8,
+    "freeStorage": 1536000
+  }
+}

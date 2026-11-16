@@ -1,0 +1,34 @@
+[
+  {
+    "name": "invalid signature",
+    "status": 400,
+    "body": {
+      "error": "Invalid GIF. Use this page to convert and upload it."
+    },
+    "previousGIFPreserved": true
+  },
+  {
+    "name": "unconverted input",
+    "status": 400,
+    "body": {
+      "error": "Invalid GIF. Use this page to convert and upload it."
+    },
+    "previousGIFPreserved": true
+  },
+  {
+    "name": "truncated frame data",
+    "status": 400,
+    "body": {
+      "error": "Invalid GIF. Use this page to convert and upload it."
+    },
+    "previousGIFPreserved": true
+  },
+  {
+    "name": "over 512 KB",
+    "status": 400,
+    "body": {
+      "error": "Converted GIF exceeds 512 KB."
+    },
+    "previousGIFPreserved": true
+  }
+]

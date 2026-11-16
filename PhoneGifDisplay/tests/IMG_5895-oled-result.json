@@ -1,0 +1,19 @@
+{
+  "file": "IMG_5895-oled",
+  "frames": 34,
+  "gifBytes": 18583,
+  "matchingFrame": 0,
+  "pixelMismatches": 0,
+  "pauseAndResume": "passed",
+  "status": {
+    "mode": "gif",
+    "paused": false,
+    "hasGif": true,
+    "storageReady": true,
+    "oledReady": true,
+    "gifBytes": 18583,
+    "framesShown": 97,
+    "loops": 2,
+    "freeStorage": 1544192
+  }
+}

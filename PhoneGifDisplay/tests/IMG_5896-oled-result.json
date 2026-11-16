@@ -1,0 +1,19 @@
+{
+  "file": "IMG_5896-oled",
+  "frames": 43,
+  "gifBytes": 25784,
+  "matchingFrame": 0,
+  "pixelMismatches": 0,
+  "pauseAndResume": "passed",
+  "status": {
+    "mode": "gif",
+    "paused": false,
+    "hasGif": true,
+    "storageReady": true,
+    "oledReady": true,
+    "gifBytes": 25784,
+    "framesShown": 107,
+    "loops": 2,
+    "freeStorage": 1536000
+  }
+}

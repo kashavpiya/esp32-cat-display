@@ -1,0 +1,15 @@
+{
+  "finalStatus": {
+    "mode": "gif",
+    "paused": false,
+    "hasGif": true,
+    "storageReady": true,
+    "oledReady": true,
+    "gifBytes": 27767,
+    "framesShown": 940,
+    "loops": 24,
+    "freeStorage": 1536000
+  },
+  "finalCaption": "check-ur-lights-plz-closeup-cat-oled.gif",
+  "savedPlaybackAfterReset": "passed"
+}

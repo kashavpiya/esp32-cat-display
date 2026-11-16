@@ -2,6 +2,8 @@
 
 A small animated OLED cat on a Seeed Studio XIAO ESP32-S3 with the XIAO Expansion Base v1.1. This is the prototype for a larger car-window GIF display.
 
+**Current firmware: [PhoneGifDisplay](PhoneGifDisplay/README.md)** adds offline phone uploads, animated monochrome previews, persistent GIF storage, and playback controls. The original sketches below are kept as working starting points.
+
 ## Hardware
 
 - Seeed Studio XIAO ESP32-S3

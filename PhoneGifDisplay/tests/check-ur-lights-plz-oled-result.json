@@ -1,0 +1,19 @@
+{
+  "file": "check-ur-lights-plz-oled",
+  "frames": 43,
+  "gifBytes": 32041,
+  "matchingFrame": 0,
+  "pixelMismatches": 0,
+  "pauseAndResume": "passed",
+  "status": {
+    "mode": "gif",
+    "paused": false,
+    "hasGif": true,
+    "storageReady": true,
+    "oledReady": true,
+    "gifBytes": 32041,
+    "framesShown": 116,
+    "loops": 2,
+    "freeStorage": 1531904
+  }
+}
