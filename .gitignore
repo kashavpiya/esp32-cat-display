@@ -1,0 +1,15 @@
+build/
+work/
+*.bin
+*.elf
+*.map
+*.o
+*.a
+*.log
+.env
+.env.*
+secrets.h
+credentials.h
+sketch.yaml
+.DS_Store
+Thumbs.db
