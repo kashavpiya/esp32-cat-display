@@ -30,7 +30,7 @@ Install **esp32 by Espressif Systems** in Boards Manager and **Adafruit SSD1306*
 ## Sketches
 
 - `XiaoOledTest/XiaoOledTest.ino`: HELLO text and a moving dot. Uploaded successfully; the display was confirmed working.
-- `PixelCat/PixelCat.ino`: a pixel cat that blinks, bobs, swishes its tail, and shows a floating heart. All graphics are drawn in code; no image assets or SD card are required.
+- `PixelCat/PixelCat.ino`: a pixel cat that blinks, bobs, swishes its tail, and shows a floating heart. All graphics are drawn in code; no image assets or SD card are required. Compiled and uploaded to the XIAO successfully; flash data verification passed. Physical animation appearance still needs user confirmation.
 
 Open the desired `.ino` file. Select board **XIAO_ESP32S3** and the connected USB serial port (currently COM3 on the development PC), then click Upload.
 
