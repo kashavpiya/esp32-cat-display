@@ -50,3 +50,7 @@ The onboard OLED is a desk prototype. A phone-sized color version will need a la
 ## Development
 
 Keep sketches, setup notes, and relevant assets here as the project develops. Build products, downloaded tools, credentials, and device backups are excluded.
+
+## License
+
+Licensed under the [MIT License](LICENSE). Third-party web library licenses are included in `PhoneGifDisplay/web/licenses/`.
